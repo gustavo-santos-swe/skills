@@ -31,6 +31,7 @@ Deeper protection (architecture tests, mutation) → **`testing`**. Auth/trust �
 | Async names | Public async methods end with **`Async`** |
 | Private fields | **`_camelCase`** |
 | Interfaces | **`I` prefix** (`IClock`) |
+| Comments | **None inline.** Why goes in the commit / PR / ADR. XML docs only where the repo already has them. Rule and exceptions: **`write-like-goose`** → Code comments |
 
 ## Tooling
 
