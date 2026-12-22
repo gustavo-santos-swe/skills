@@ -134,8 +134,17 @@ Don't ask a label ("One voice?") plus "Which?". If they cannot see the stake, th
 | Review reply (author side) | What the code was doing | Prose, one or two short paragraphs, as said to the reviewer. No status opener, no praise, no SHA as a sentence. |
 | PR / ticket / plan / ADR | Conclusion / Briefing | Direct. Numbered Changes / checklist when it is a sequence. |
 | Commit | Conventional subject | **`git-practices`** owns format. This skill owns word choice only. |
-| Code comment | The why / constraint, or omit | Why only. No chat formatting. |
+| Code comment | Omit | No inline `//` / `#` comments in a change. See [Code comments](#code-comments). |
 | Skill step | The command | Procedure. Completion criterion checkable. |
+
+## Code comments
+
+Default is none. A change ships no inline `//` or `#` comments, in source or in tests.
+
+- The why goes where it is read: the commit body, the PR body, or an ADR. Not next to the line.
+- A line that needs a comment to be understood gets a better name, a smaller method, or a test whose name says it.
+- Allowed, because the repo or the language owns them: XML docs / docstrings on public members where the repo already has them; pragma and analyzer suppressions with their short reason; `// Arrange` / `// Act` / `// Assert` bare markers in repos that already use them. Nothing after the marker.
+- Existing comments in touched code stay as they are. Don't delete or reword them as a drive-by.
 
 ## Anti-AI
 
